@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AjouterEmployeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Analyseentretiensform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AttestationStageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AttestationTravailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Domiciliationform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EntretienForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AttestationTravailSalaireForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CertificatTravailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FinContratForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ContratCDDFourForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ContratCDDForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ListeEntretiensForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
